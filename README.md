@@ -35,7 +35,7 @@ Building self-healing automation workflows for legal, compliance, and insurance 
 
 Dual-LLM system where one agent creates technical content and another judges quality before delivery. Automated refinement loop routes low-scoring drafts back for improvement.
 
-🔗 **[View Repository](https://github.com/yourusername/n8n-shadow-evaluator)**
+🔗 **[View Repository](https://github.com/thomasroopa/n8n-shadow-evaluator)**
 
 ---
 
@@ -45,7 +45,7 @@ Dual-LLM system where one agent creates technical content and another judges qua
 
 Automated regulatory remediation with JavaScript validation layer that detects compliance gaps and triggers self-healing fixes.
 
-🔗 **[View Repository](https://github.com/yourusername/n8n-compliance-system)**
+🔗 **[View Repository](https://github.com/thomasroopa/n8n-compliance-system)**
 
 ---
 
@@ -55,7 +55,7 @@ Automated regulatory remediation with JavaScript validation layer that detects c
 
 Human-in-the-Loop workflow to classify and risk-score legal contracts. Surfaces high-risk clauses and reduces manual review time.
 
-🔗 **[View Repository](https://github.com/yourusername/n8n-legal-ai)**
+🔗 **[View Repository](https://github.com/thomasroopa/n8n-legal-ai)**
 
 ---
 
@@ -65,7 +65,7 @@ Human-in-the-Loop workflow to classify and risk-score legal contracts. Surfaces 
 
 Multimodal RAG system for querying insurance PDFs and images. Uses vector search for precise policy retrieval.
 
-🔗 **[View Repository](https://github.com/yourusername/n8n-insurance-intel)**
+🔗 **[View Repository](https://github.com/thomasroopa/n8n-insurance-intel)**
 
 ---
 
@@ -75,7 +75,7 @@ Multimodal RAG system for querying insurance PDFs and images. Uses vector search
 
 n8n workflow that detects embedded images in emails and routes them into Google Drive. Standardizes file naming and folder structures.
 
-🔗 **[View Repository](https://github.com/yourusername/n8n-doc-management)**
+🔗 **[View Repository](https://github.com/thomasroopa/n8n-doc-management)**
 
 ---
 
